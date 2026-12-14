@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adapted from the Onshape 1.224 export. Collision meshes use STL convex hulls in PyBullet. -->
+<robot name="assembly_1">
+    <link name="partbody">
+        <inertial>
+            <mass value="0.242914" />
+            <origin xyz="0.0052618 0.0150734 0.0072385" rpy="0 -0.941471 0" />
+            <inertia ixx="5.33019e-05" ixy="3.99568e-06" ixz="7.15625e-08" iyy="0.000189101" iyz="-2.70618e-08" izz="0.000171546" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0.941471 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 -0.941471 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_1">
+        <inertial>
+            <mass value="1.86911" />
+            <origin xyz="-6.27941e-16 4.12541e-15 0.0145373" rpy="0 -0 0" />
+            <inertia ixx="0.00136168" ixy="0" ixz="0" iyy="0.00136168" iyz="0" izz="0.00243734" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_1.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_2">
+        <inertial>
+            <mass value="0.0849403" />
+            <origin xyz="0.0129187 0.014 0.000228428" rpy="0 -0.0294058 0" />
+            <inertia ixx="1.44581e-05" ixy="0" ixz="-1.82973e-07" iyy="3.17645e-05" iyz="-2.16896e-11" izz="2.8094e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0104829 0.014 0.00531051" rpy="0 -0.0294058 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0.0104829 0.014 0.00531051" rpy="0 -0.0294058 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_2_1">
+        <inertial>
+            <mass value="0.0139443" />
+            <origin xyz="0.0157056 0.00227883 0.00599994" rpy="0 -0 0" />
+            <inertia ixx="5.22048e-07" ixy="-4.26451e-07" ixz="-9.70436e-12" iyy="3.16489e-06" iyz="-2.70083e-12" izz="2.98772e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0536102 -0.00937666 0.006" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0.0536102 -0.00937666 0.006" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2_1.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_2_2">
+        <inertial>
+            <mass value="0.0139443" />
+            <origin xyz="0.0158281 0.00115356 0.00599994" rpy="0 0 -0.0713395" />
+            <inertia ixx="5.22048e-07" ixy="-4.26451e-07" ixz="-9.70436e-12" iyy="3.16489e-06" iyz="-2.70083e-12" izz="2.98772e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0528054 -0.0131741 0.006" rpy="0 0 -0.0713395" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0.0528054 -0.0131741 0.006" rpy="0 0 -0.0713395" />
+            <geometry>
+                <mesh filename="meshes/PartBody_2_1.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_3">
+        <inertial>
+            <mass value="0.14717" />
+            <origin xyz="5.12355e-05 0.00402038 0.0562817" rpy="0 0.957809 0" />
+            <inertia ixx="0.000149303" ixy="3.01523e-06" ixz="0.000156431" iyy="0.000346404" iyz="-2.55777e-06" izz="0.000201379" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -0.002 0" rpy="0 0.957809 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 -0.002 0" rpy="0 0.957809 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_3.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_4">
+        <inertial>
+            <mass value="0.0712897" />
+            <origin xyz="0.0165793 1.50082e-06 -6.05477e-07" rpy="1.8274 -0 0" />
+            <inertia ixx="1.38217e-05" ixy="-1.83691e-10" ixz="1.59868e-09" iyy="1.34296e-05" iyz="1.00785e-09" izz="1.2888e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0.003 0 0" rpy="1.8274 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_4.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0.003 0 0" rpy="1.8274 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_4.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_5">
+        <inertial>
+            <mass value="1.4494" />
+            <origin xyz="-0.0266839 -0.0168642 0.0390393" rpy="0 -0 -2.579" />
+            <inertia ixx="0.00304206" ixy="-1.91004e-05" ixz="-0.00256118" iyy="0.00566478" iyz="-1.48651e-05" izz="0.00306657" />
+        </inertial>
+        <visual>
+            <origin xyz="-5.70158e-19 -3.59527e-19 -0.01" rpy="0 -0 -2.579" />
+            <geometry>
+                <mesh filename="meshes/PartBody_5.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="-5.70158e-19 -3.59527e-19 -0.01" rpy="0 -0 -2.579" />
+            <geometry>
+                <mesh filename="meshes/PartBody_5.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="partbody_6">
+        <inertial>
+            <mass value="0.0524864" />
+            <origin xyz="0.024882 8.64936e-13 7.30053e-13" rpy="0.699611 -0 0" />
+            <inertia ixx="1.3063e-05" ixy="1.6642e-15" ixz="0" iyy="2.15581e-05" iyz="0" izz="2.62564e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0.01 -5.15709e-19 -4.34032e-19" rpy="0.699611 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0.01 -5.15709e-19 -4.34032e-19" rpy="0.699611 -0 0" />
+            <geometry>
+                <mesh filename="meshes/PartBody_6.stl" scale="1 1 1" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="root">
+        <inertial>
+            <mass value="0" />
+            <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0" />
+        </inertial>
+    </link>
+    <joint name="dof_j1" type="continuous">
+        <origin xyz="-2.73083e-18 5.35325e-18 0.031" rpy="0 0 -5.55112e-17" />
+        <axis xyz="0 0 -1" />
+        <parent link="partbody_1" />
+        <child link="partbody_5" />
+    </joint>
+    <joint name="dof_j2" type="continuous">
+        <origin xyz="-0.0965933 -0.0384472 0.112982" rpy="-1.29189e-15 -7.77903e-17 -2.579" />
+        <axis xyz="0 1 0" />
+        <parent link="partbody_5" />
+        <child link="partbody_3" />
+    </joint>
+    <joint name="dof_j3" type="continuous">
+        <origin xyz="0.0169031 0.01 0.132405" rpy="-2.81339e-17 -0.612987 -8.59384e-17" />
+        <axis xyz="0 -1 0" />
+        <parent link="partbody_3" />
+        <child link="partbody" />
+    </joint>
+    <joint name="dof_j4" type="continuous">
+        <origin xyz="0.0356103 0.0133976 0.0489097" rpy="-6.38301e-15 -0.941471 3.09829e-15" />
+        <axis xyz="-1 0 0" />
+        <parent link="partbody" />
+        <child link="partbody_6" />
+    </joint>
+    <joint name="dof_j5" type="continuous">
+        <origin xyz="0.0639952 -0.0107113 -0.00901488" rpy="0.699611 -6.40813e-17 -1.42235e-16" />
+        <axis xyz="0 -1 0" />
+        <parent link="partbody_6" />
+        <child link="partbody_2" />
+    </joint>
+    <joint name="dof_j6" type="continuous">
+        <origin xyz="0.03362 0.014 0.000988907" rpy="-3.53255e-16 -0.0294058 6.32432e-16" />
+        <axis xyz="-1 0 0" />
+        <parent link="partbody_2" />
+        <child link="partbody_4" />
+    </joint>
+    <joint name="dof_j7" type="continuous">
+        <origin xyz="0.0338844 0.00262921 0.0136208" rpy="1.82955 -0.12754 -0.0336536" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="partbody_4" />
+        <child link="partbody_2_1" />
+    </joint>
+    <joint name="dof_j8" type="continuous">
+        <origin xyz="0.0338844 -0.00262921 -0.0136208" rpy="-1.31419 2.19549e-15 7.61912e-15" />
+        <axis xyz="0 0 -1" />
+        <parent link="partbody_4" />
+        <child link="partbody_2_2" />
+    </joint>
+    <joint name="fixed_node_to_root_joint" type="fixed">
+        <origin xyz="-5.69955e-05 9.87194e-05 0" rpy="0 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="root" />
+        <child link="partbody_1" />
+    </joint>
+</robot>
